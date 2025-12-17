@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>ATOMOS - Quantum Mechanical Model Learning Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="logo1.png">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body>
+    <!-- Success Notification -->
+    <div id="successNotification" class="notification" style="display: none;">
+        <span>✓</span> <span id="notificationText">Ready!</span>
+    </div>
+
+    <!-- Main Container -->
+    <div id="mainContainer" class="main-container">
+        <!-- Header -->
+        <header class="main-header">
+            <button id="menuToggle" class="menu-toggle">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <h1 class="header-title">ATOMOS</h1>
+            <div class="header-icons">
+                <img src="logo2.png" alt="ATOMOS Icon" class="header-logo">
+            </div>
+        </header>
+        <div id="menuBackdrop" class="menu-backdrop"></div>
+
+        <!-- Side Menu -->
+        <aside id="sideMenu" class="side-menu">
+            <nav id="menuNav" class="menu-nav">
+                <!-- Menu items will be dynamically loaded -->
+            </nav>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Home Page -->
+            <div id="homePage" class="page active">
+                <section class="hero-section">
+                    <div class="hero-content">
+                        <h1 class="hero-title">ATOMOS</h1>
+                        <p class="hero-tagline">YOUR GATEWAY TO THE QUANTUM MECHANICAL MODEL.</p>
+                        <button class="btn-get-started" onclick="app.navigateTo('periodicTable')">Get Started</button>
+                    </div>
+                    <div class="hero-icons">
+                        <img src="logo1.png" alt="ATOMOS Logo" class="hero-logo-image">
+                    </div>
+                </section>
+
+                <section class="about-section">
+                    <h2 class="section-title">WHAT IS ATOMOS ALL ABOUT?</h2>
+                    <div class="about-content">
+                        <p class="about-text">ATOMOS is a learning website that helps junior high students understand atoms and the Quantum Mechanical Model through easy explanations, animations, and interactive activities. It makes complex science topics simpler and more fun to explore.</p>
+                        <svg class="about-atom-icon" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="100" cy="100" r="10" fill="#000"/>
+                            <ellipse cx="100" cy="100" rx="80" ry="40" fill="none" stroke="#000" stroke-width="2"/>
+                            <ellipse cx="100" cy="100" rx="40" ry="80" fill="none" stroke="#000" stroke-width="2"/>
+                            <ellipse cx="100" cy="100" rx="70" ry="30" fill="none" stroke="#000" stroke-width="2" transform="rotate(45 100 100)"/>
+                            <ellipse cx="100" cy="100" rx="70" ry="30" fill="none" stroke="#000" stroke-width="2" transform="rotate(-45 100 100)"/>
+                        </svg>
+                    </div>
+                </section>
+
+                <section class="expectations-section">
+                    <h2 class="section-title">WHAT TO EXPECT IN ATOMOS?</h2>
+                    <div class="expectations-grid">
+                        <div class="expectation-card">
+                            <h3>Interactive Lessons</h3>
+                            <p>Learn about atoms and the Quantum Mechanical Model through animations, visuals, and easy-to-follow explanations.</p>
+                        </div>
+                        <div class="expectation-card">
+                            <h3>Simulations & Models</h3>
+                            <p>See how electrons move, orbitals form, and atoms behave in ways that are hard to imagine in real life.</p>
+                        </div>
+                        <div class="expectation-card">
+                            <h3>Science Made Simple</h3>
+                            <p>Discover the invisible world of atoms in a way that's clear, visual, and easy to remember.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- History and Development Page -->
+            <div id="historyPage" class="page">
+                <h1>Development of the Quantum Mechanical Model of the Atom</h1>
+                <div class="content-section">
+                    <div class="timeline-section">
+                        <h2>Historical Timeline</h2>
+                        
+                        <div class="timeline-item scientist-profile">
+                            <div class="scientist-layout">
+                                <div class="scientist-image">
+                                    <img src="de-broglie.jpg" alt="Louis de Broglie">
+                                </div>
+                                <div class="scientist-content">
+                                    <h3>Louis de Broglie - Wave-Particle Duality (1924)</h3>
+                                    <p><strong>De Broglie Wavelength:</strong> Proposed that all matter exhibits wave-like properties. The wavelength (λ) of a particle is inversely proportional to its momentum: λ = h/p, where h is Planck's constant and p is momentum.</p>
+                                    <p><strong>Significance:</strong> This revolutionary idea suggested that electrons, like light, have both particle and wave characteristics, laying the groundwork for quantum mechanics.</p>
+                                    <p><strong>Reference:</strong>
+    <a href="https://www.britannica.com/biography/Louis-de-Broglie" target="_blank" rel="noopener noreferrer">
+        Cline, B.L. (2025, August 11). Louis de Broglie. Encyclopedia Britannica.
+    </a>
+</p>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item scientist-profile">
+                            <div class="scientist-layout">
+                                <div class="scientist-image">
+                                    <img src="werner-heisenberg.jpg" alt="Werner Heisenberg">
+                                </div>
+                                <div class="scientist-content">
+                                    <h3>Werner Heisenberg - Uncertainty Principle (1927)</h3>
+                                    <p><strong>The Principle:</strong> It is impossible to simultaneously know both the exact position and exact momentum of a particle. The more precisely one property is measured, the less precisely the other can be known.</p>
+                                    <p><strong>Mathematical Expression:</strong> Δx · Δp ≥ h/4π</p>
+                                    <p><strong>Impact:</strong> This principle fundamentally changed our understanding of atomic behavior, showing that at the quantum level, nature has inherent uncertainty.</p>
+                                    <p><strong>Reference:</strong>
+                                      <a href="https://www.britannica.com/biography/Werner-Heisenberg" target="_blank" rel="noopener noreferrer">
+            Beyler, R. (2025, December 1). Werner Heisenberg. Encyclopedia Britannica.
+        </a></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item scientist-profile">
+                            <div class="scientist-layout">
+                                <div class="scientist-image">
+                                    <img src="erwin-schrodinger.jpg" alt="Erwin Schrödinger">
+                                </div>
+                                <div class="scientist-content">
+                                    <h3>Erwin Schrödinger - Quantum Mechanical Model (1926)</h3>
+                                    <p><strong>Schrödinger's Wave Equation:</strong> Developed a mathematical equation that describes how the quantum state of a physical system changes over time. The equation treats electrons as wave functions rather than particles in fixed orbits.</p>
+                                    <p><strong>Key Concept:</strong> Electrons exist in "orbitals" - regions of space where there is a high probability of finding an electron, rather than in fixed circular paths.</p>
+                                    <p><strong>Revolution:</strong> This model replaced Bohr's planetary model and became the foundation of modern quantum chemistry.</p>
+                                    <strong>Reference:</strong>
+                                     <a href="https://www.britannica.com/biography/Erwin-Schrodinger" target="_blank" rel="noopener noreferrer">
+            Bernstein, J. (2025, October 27). Erwin Schrödinger. Encyclopedia Britannica.
+        </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="comparison-section">
+                            <h2>Bohr Model vs. Quantum Mechanical Model</h2>
+                            <div class="comparison-images">
+                                <div class="comparison-image-card">
+                                    <img src="bohrs-model.jpg" alt="Bohr's Model">
+                                    <p class="image-caption">Bohr's Planetary Model</p>
+                                </div>
+                                <div class="comparison-image-card">
+                                    <img src="electron-cloud.jpg" alt="Electron Cloud Model">
+                                    <p class="image-caption">Quantum Mechanical Electron Cloud</p>
+                                </div>
+                            </div>
+                            <div class="comparison-grid">
+                                <div class="comparison-card">
+                                    <h3>Bohr Model (1913)</h3>
+                                    <ul>
+                                        <li>Electrons orbit the nucleus in fixed circular paths</li>
+                                        <li>Each orbit has a specific energy level</li>
+                                        <li>Electrons can jump between orbits by absorbing or emitting energy</li>
+                                        <li>Works well for hydrogen but fails for multi-electron atoms</li>
+                                        <li>Treats electrons as particles only</li>
+                                    </ul>
+                                </div>
+                                <div class="comparison-card">
+                                    <h3>Quantum Mechanical Model (1926)</h3>
+                                    <ul>
+                                        <li>Electrons exist in orbitals - 3D regions of probability</li>
+                                        <li>Cannot determine exact position and momentum simultaneously</li>
+                                        <li>Describes electron behavior using wave functions</li>
+                                        <li>Accurately predicts behavior of all atoms</li>
+                                        <li>Treats electrons as both particles and waves</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div>
+    <strong>Primary Reference:</strong>
+    <a href="https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(CK-12)/05%3A_Electrons_in_Atoms/5.11%3A_Quantum_Mechanical_Atomic_Model"
+       target="_blank" rel="noopener noreferrer">
+        Libretexts. (2025, March 21). 5.11: Quantum Mechanical Atomic Model. Chemistry LibreTexts.
+    </a>
+</div>
+                            <div>
+    <strong>Secondary Reference:</strong>
+    MMANALANG. (n.d.). <em>BSEd (Sci) SESE 102: Inorganic Chemistry Course Content (Lecture Notes)</em> [Lecture notes]. DMMMSU.
+</div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+
+            <!-- Four Quantum Numbers Page -->
+            <div id="quantumNumbersPage" class="page">
+                <h1>The Four Quantum Numbers</h1>
+                <div class="content-section">
+                    <p class="intro-text">Quantum numbers are like an address system for electrons. Each electron in an atom has a unique set of four quantum numbers that describe its energy, shape, orientation, and spin.</p>
+                    
+                    <div class="quantum-number-section">
+                        <h2>1. Principal Quantum Number (n)</h2>
+                        <div class="qn-details">
+                            <p><strong>Symbol:</strong> n</p>
+                            <p><strong>Allowed Values:</strong> Positive integers (1, 2, 3, 4, ...)</p>
+                            <p><strong>Meaning:</strong> Indicates the main energy level or shell of an electron. Higher n values mean the electron is farther from the nucleus and has more energy.</p>
+                            <p><strong>Determines:</strong> The size of the orbital and the energy of the electron</p>
+                            <p><strong>Example:</strong> n=1 is the first shell (closest to nucleus), n=2 is the second shell, etc.</p>
+                        </div>
+                    </div>
+
+                    <div class="quantum-number-section">
+                        <h2>2. Azimuthal Quantum Number (l)</h2>
+                        <div class="qn-details">
+                            <p><strong>Symbol:</strong> l (lowercase L)</p>
+                            <p><strong>Allowed Values:</strong> 0 to (n-1)</p>
+                            <p><strong>Meaning:</strong> Defines the shape of the orbital</p>
+                            <p><strong>Orbital Types:</strong></p>
+                            <ul>
+                                <li>l = 0 → s orbital (spherical)</li>
+                                <li>l = 1 → p orbital (dumbbell-shaped)</li>
+                                <li>l = 2 → d orbital (cloverleaf-shaped)</li>
+                                <li>l = 3 → f orbital (complex shapes)</li>
+                            </ul>
+                            <p><strong>Example:</strong> If n=3, then l can be 0, 1, or 2 (corresponding to 3s, 3p, or 3d orbitals)</p>
+                        </div>
+                    </div>
+
+                    <div class="quantum-number-section">
+                        <h2>3. Magnetic Quantum Number (m<sub>l</sub>)</h2>
+                        <div class="qn-details">
+                            <p><strong>Symbol:</strong> m<sub>l</sub></p>
+                            <p><strong>Allowed Values:</strong> -l to +l (including 0)</p>
+                            <p><strong>Meaning:</strong> Specifies the orientation of the orbital in space</p>
+                            <p><strong>Number of Orbitals:</strong></p>
+                            <ul>
+                                <li>s orbitals (l=0): 1 orientation (m<sub>l</sub>=0)</li>
+                                <li>p orbitals (l=1): 3 orientations (m<sub>l</sub>=-1, 0, +1) → p<sub>x</sub>, p<sub>y</sub>, p<sub>z</sub></li>
+                                <li>d orbitals (l=2): 5 orientations (m<sub>l</sub>=-2, -1, 0, +1, +2)</li>
+                                <li>f orbitals (l=3): 7 orientations (m<sub>l</sub>=-3, -2, -1, 0, +1, +2, +3)</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="quantum-number-section">
+                        <h2>4. Spin Quantum Number (m<sub>s</sub>)</h2>
+                        <div class="qn-details">
+                            <p><strong>Symbol:</strong> m<sub>s</sub></p>
+                            <p><strong>Allowed Values:</strong> +½ or -½</p>
+                            <p><strong>Meaning:</strong> Describes the intrinsic angular momentum (spin) of the electron</p>
+                            <p><strong>Representation:</strong></p>
+                            <ul>
+                                <li>+½ → spin up (↑)</li>
+                                <li>-½ → spin down (↓)</li>
+                            </ul>
+                            <p><strong>Pauli Exclusion Principle:</strong> No two electrons in an atom can have the same set of all four quantum numbers. This means each orbital can hold a maximum of 2 electrons with opposite spins.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Periodic Table Simulation Page -->
+            <div id="periodicTablePage" class="page">
+                <div class="simulation-header">
+                    <h1>Periodic Table of Elements</h1>
+                </div>
+                
+                <div class="periodic-table-container">
+                    <div id="periodicTable" class="periodic-table">
+                        <!-- Generated by JavaScript -->
+                    </div>
+                </div>
+
+                <div class="simulation-panels">
+                    <div class="simulation-panel">
+                        <h3 class="panel-title">Electron Cloud</h3>
+                        <div class="canvas-wrapper">
+                            <canvas id="electronCloudCanvas"></canvas>
+                            <div class="canvas-controls">
+                                <label class="control-label">
+                                    <input type="checkbox" id="valenceElectronToggle" checked>
+                                    Valence Electron
+                                </label>
+                                <div class="speed-controls">
+                                    <span class="speed-label">Rotation Speed:</span>
+                                    <button class="speed-btn" onclick="simulationManager.changeElectronCloudSpeed('slower')">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M19 12H5M12 19l-7-7 7-7"/>
+                                        </svg>
+                                        Slower
+                                    </button>
+                                    <button class="speed-btn" onclick="simulationManager.changeElectronCloudSpeed('pause')">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <rect x="6" y="4" width="4" height="16"/>
+                                            <rect x="14" y="4" width="4" height="16"/>
+                                        </svg>
+                                        Pause
+                                    </button>
+                                    <button class="speed-btn" onclick="simulationManager.changeElectronCloudSpeed('faster')">
+                                        Faster
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="instruction-bubble">
+                            <p>Toggle the checkbox to show/hide valence electrons. Use speed controls to adjust rotation speed or pause the animation.</p>
+                        </div>
+                    </div>
+
+                    <div class="simulation-panel">
+                        <h3 class="panel-title">Bohr's Model</h3>
+                        <div class="canvas-wrapper">
+                            <canvas id="bohrCanvas"></canvas>
+                            <div class="canvas-controls">
+                                <div class="speed-controls">
+                                    <span class="speed-label">Rotation Speed:</span>
+                                    <button class="speed-btn" onclick="simulationManager.changeBohrSpeed('slower')">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M19 12H5M12 19l-7-7 7-7"/>
+                                        </svg>
+                                        Slower
+                                    </button>
+                                    <button class="speed-btn" onclick="simulationManager.changeBohrSpeed('pause')">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <rect x="6" y="4" width="4" height="16"/>
+                                            <rect x="14" y="4" width="4" height="16"/>
+                                        </svg>
+                                        Pause
+                                    </button>
+                                    <button class="speed-btn" onclick="simulationManager.changeBohrSpeed('faster')">
+                                        Faster
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="instruction-bubble">
+                            <p>Interactive 3D Bohr model showing electrons orbiting the nucleus. Use speed controls to adjust electron orbital speed. Drag to rotate and scroll to zoom in/out.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="element-details-section">
+                    <div class="element-info-box">
+                        <div class="element-number" id="detailElementNumber">1</div>
+                        <div class="element-symbol-large" id="detailElementSymbol">H</div>
+                        <div class="element-name" id="detailElementName">Hydrogen</div>
+                        <div class="element-mass" id="detailElementMass">1.008</div>
+                    </div>
+
+                    <div class="electron-config-section">
+                        <h3 class="panel-title">Electron Configuration</h3>
+                        <div id="electronConfigDisplay" class="electron-config-display">
+                            <!-- Generated by JavaScript -->
+                        </div>
+                        <div class="shorthand-section">
+                            <label class="control-label">
+                                <input type="checkbox" id="shorthandToggle">
+                                Shorthand Notation
+                            </label>
+                            <div id="shorthandDisplay" class="shorthand-display" style="display: none;">1s¹</div>
+                        </div>
+                        <div class="instruction-bubble">
+                            <p>Toggle shorthand notation to see the abbreviated electron configuration using noble gas core notation (e.g., [Ne] 3s² 3p¹).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Electron Configuration Page -->
+            <div id="electronConfigPage" class="page">
+                <h1>I. Introduction: Defining Electron Configuration</h1>
+                <div class="content-section">
+                    <p><b><h3>Definition:</h3></b>Electron configuration is the arrangement of electrons in the orbitals of an atom.</p>
+                    <p><b><h3>Significance:</h3></b> Understanding configuration is essential for explaining an element's chemical properties, bonding behavior, and physical placement on the Periodic Table.</p>
+                    <p><b><h3>Key Concepts:</h3></b> Review of quantum numbers and subshells (s, p, d, f) (briefly).</p>
+                
+                <h1>II. The Rules Governing Electron Arrangement in Atoms</h1>
+               <p class="center-text">
+    This section details the three fundamental rules (principles) that dictate how electrons fill the atomic orbitals for maximum stability.
+</p>
+
+                    <div class="config-section scientist-profile">
+                        <div class="scientist-layout">
+                            <div class="scientist-image">
+                                <img src="niels-bohr.jpeg" alt="Niels Bohr">
+                            </div>
+                            <div class="scientist-content">
+                                <h2>A. The Aufbau Principle (The "Building Up" Principle)</h2>
+                                <p><strong>Rule:</strong> Electrons occupy the lowest energy orbitals available before occupying higher energy orbitals.</p>
+                                <p><strong>Application:</strong>The principle dictates the standard filling order (e.g., 1𝑠→2𝑠 → 2𝑝 → 3𝑝 𝑒𝑡𝑐.)</p>
+                                <p><strong>Proponent:</strong>: Niels Bohr (Danish theoretical physicist).</p>
+                                <p><strong>Short Fact:</strong>He was awarded the 1922 Nobel Prize in Physics for his work on atomic structure, and he developed the famous planetary (Bohr) model of the atom.</p>
+                                 <div class="topics-image">
+                                <img src="Picture3.png" alt="">
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="config-section scientist-profile">
+                        <div class="scientist-layout">
+                            <div class="scientist-image">
+                                <img src="hund.webp" alt="Friedrich Hund">
+                            </div>
+                            <div class="scientist-content">
+                                <h2>B. Hund's Rule (Rule of Maximum Multiplicity)</h2>
+                                <p><strong>Rule:</strong> When electrons occupy degenerate orbitals (orbitals with the same energy, such as the three p orbitals), maximum stability is achieved when the number of electrons with the same spin is maximized.</p>
+                                <p><strong>Application:</strong> Every orbital in a subshell is first singly occupied with electrons of parallel spin before any orbital is doubly occupied.</p>
+                             <div class="topics-image">
+                                <img src="Picture.png" alt="">
+                            </div>    
+                                <p><strong>Proponent:</strong> Friedrich Hermann Hund (German physicist).</p>
+                                <p><strong>Short Fact:</strong> His collaborative work on the electronic structure of molecules led to the development of the molecular orbital theory, often referred to as the Hund–Mulliken MO theory.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="config-section scientist-profile">
+                        <div class="scientist-layout">
+                            <div class="scientist-image">
+                                <img src="pauli.jpg" alt="Wolfgang Pauli">
+                            </div>
+                            <div class="scientist-content">
+                                <h2>C. Pauli Exclusion Principle</h2>
+                                <p><strong>Rule:</strong> Wolfgang Ernst Pauli (Austrian-Swiss theoretical physicist)</p>
+                                <p><strong>Application:</strong> This limits the occupancy of any single orbital to a maximum of two electrons, and those two electrons must have opposite spins.</p>
+                                <p><strong>Proponent:</strong> Wolfgang Ernst Pauli (Austrian-Swiss theoretical physicist). 
+ Short Fact: He won the 1945 Nobel Prize in Physics for the discovery of this principle and also successfully hypothesized the existence of the neutrino.</p>
+                                 <div class="topics-image">
+                                <img src="Picture4.jpg" alt="">
+                            </div>
+
+                                <h1>III. Electron Configuration Notation</h1>
+                                <p><strong>Standard Notation:</strong> Writing the full sequence of filled subshells and the number of electrons in each (e.g., Na: 1s² 2s² 2p⁶ 3s¹).</p>
+                                <p><strong>Abbreviated (Noble Gas) Notation:</strong>Using the preceding noble gas symbol to represent the core electrons (e.g., Na: [Ne] 3s¹).</p>
+                                <p><strong>Orbital Diagram:</strong>Visual representation of orbitals as boxes/lines and electrons as arrows (to show spin).</p>
+                                <p><strong>Exceptional Electronic Configurations:</strong>Discussing stability associated with exactly half-filled or completely filled d and f subshells (e.g.,Cr and Cu).</p>
+                                <p><strong>Excited State Configuration:</strong>The temporary, less stable state where an electron moves to a higher energy orbital than the ground state.</p>
+                           
+
+                                  <h1>IV. The Periodic Table as a Map of Electron Configuration</h1>
+                                <p><strong></strong>This section explicitly links an element's location on the Periodic Table to its electronic structure.</p>
+                                <p><strong>The Periodic Law and Electron Structure:</strong> The structure of the Periodic Table is organized to reflect the recurring patterns (periodicity) of valence electron configurations.</p>
+                                <h3>A. The Periodic Blocks (s, p, d, f Blocks)</h3>
+                                <p><strong>Concept:</strong>The Periodic Table is chemically divided into four blocks based on the type of subshell being filled by the last (distinguishing) electron.</p>
+                                 <div class="topics-image">
+                                <img src="Picture2.jpg" alt="">
+                            </div>
+                            <h3>B. Periods (Rows) </h3>
+                            <p><strong>Concept:</strong>The period number (row number) corresponds to the highest principal quantum number (n) and the highest energy shell containing valence electrons.</p>
+                            <h3>C. Groups (Columns) </h3>
+                            <p><strong>Concept:</strong>Elements in the same column (group) share similar valence electron configurations, particularly the same number of valence electrons (for main group elements).</p>
+                            <p><strong>Significance:</strong>This similarity in outer shell structure is the primary reason elements in the same group exhibit similar chemical reactivity and properties.</p>
+                            
+                        </div>
+                     </div>
+                 </div>
+             </div>
+         </div>
+              
+                 <!-- Activities Page -->
+<div id="activitiesPage" class="page">
+    <h1>Student Activities</h1>
+    <p class="subtitle">Complete these weekly activities to reinforce your understanding of the Quantum Mechanical Model</p>
+    <div class="activities-list">
+        <a href="https://drive.google.com/drive/folders/1l8G5uUCsaVsBZ5Lw59RIcBZtWRBv-EyG" class="activity-link" target="_blank" rel="noopener">
+            <div class="activity-number">Week 1</div>
+            <div class="activity-details">
+                <h3>History and Development of the Quantum Mechanical Model</h3>
+                <p>Explore the timeline of atomic theory development and key scientists who contributed to the Quantum Mechanical Model.</p>
+                <button class="activity-button" onclick="event.stopPropagation(); window.open('https://drive.google.com/drive/folders/1l8G5uUCsaVsBZ5Lw59RIcBZtWRBv-EyG', '_blank');">
+                    <span>Open Activity</span>
+                    <svg class="button-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                </button>
+            </div>
+        </a>
+        
+        <a href="https://drive.google.com/drive/folders/1mDcxFlYThNa1GNsXODI7bJBPZdQl122P" class="activity-link" target="_blank" rel="noopener">
+            <div class="activity-number">Week 2</div>
+            <div class="activity-details">
+                <h3>The Four Quantum Numbers</h3>
+                <p>Master the principal, azimuthal, magnetic, and spin quantum numbers.</p>
+                <button class="activity-button" onclick="event.stopPropagation(); window.open('https://drive.google.com/drive/folders/1mDcxFlYThNa1GNsXODI7bJBPZdQl122P', '_blank');">
+                    <span>Open Activity</span>
+                    <svg class="button-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                </button>
+            </div>
+        </a>
+        
+        <a href="https://drive.google.com/drive/folders/1EN2rebtbFQhpoJPkJRvPadq6U-TMbE2q" class="activity-link" target="_blank" rel="noopener">
+            <div class="activity-number">Week 3</div>
+            <div class="activity-details">
+                <h3>Electron Configuration</h3>
+                <p>Practice writing electron configurations and orbital diagrams with guided exercises and examples.</p>
+                <button class="activity-button" onclick="event.stopPropagation(); window.open('https://drive.google.com/drive/folders/1EN2rebtbFQhpoJPkJRvPadq6U-TMbE2q', '_blank');">
+                    <span>Open Activity</span>
+                    <svg class="button-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                </button>
+            </div>
+        </a>
+    </div>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
